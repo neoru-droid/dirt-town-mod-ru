@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru)
+[Русский ↓](#user-content-ru)
 
 # Dirt Town - Foreman's Deck Mod Menu v1.0 [EN / RU]
 
@@ -39,7 +39,7 @@ Right-docked dispatch clipboard for **Dirt Town** (Steam Build 27140130, x64): s
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Dirt Town - Мод-меню «Пульт прораба» v1.0 [EN / RU]
 
