@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/dirt-town/)
 
 # Dirt Town - Foreman's Deck Mod Menu v1.0 [EN / RU]
 
@@ -7,7 +7,9 @@
 
 Right-docked dispatch clipboard for **Dirt Town** (Steam Build 27140130, x64): site ledger, all 23 vehicles & attachments spawner with native photos, live kN rimpull gauge, Valley beacons, weather controls, and one-click save backup. All packages are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
-[Mod Page](https://neoru-droid.github.io/en/games/dirt-town/) | [Boosty](https://boosty.to/cd_tixo) | [Telegram @neoru_droid](https://t.me/neoru_droid)
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/dirt-town/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/dirt-town-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/7d136ebe-658f-4c2a-90e1-d2e7b5235710)
 
 ## Screenshots
 
@@ -34,7 +36,6 @@ Right-docked dispatch clipboard for **Dirt Town** (Steam Build 27140130, x64): s
 
 - `DirtTown_CheatTable_v1.0.zip` - bilingual EN / RU Cheat Engine table (19 options).
 - `DirtTown_StarterSave_FullFleet_v1.0.zip` - unlocked profile with all 24 vehicle classes, `$500,000`, and untouched Valley & Flower Hill starts (press `Win+R`, open `%APPDATA%\Dirt Town\<AccountID>\`, create `player` and `saves` folders if missing, and extract).
-
 <!-- NEORU_EN_END -->
 
 ---
@@ -47,7 +48,9 @@ Right-docked dispatch clipboard for **Dirt Town** (Steam Build 27140130, x64): s
 
 Планшет прораба для **Dirt Town** (Steam Build 27140130, x64): касса участка, спавнер всех 23 машин и навесного с родными фото, живой манометр тяги, карта маяков Долины, погода и бэкап сохранений. Все пакеты открыты сразу; поддержка на [Boosty](https://boosty.to/cd_tixo) добровольная.
 
-[Страница на сайте](https://neoru-droid.github.io/games/dirt-town/) | [Boosty](https://boosty.to/cd_tixo) | [Telegram @neoru_droid](https://t.me/neoru_droid)
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/dirt-town/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/dirt-town-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/7d136ebe-658f-4c2a-90e1-d2e7b5235710) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Скриншоты
 
