@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/dirt-town/)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/dirt-town/)
 
 # Dirt Town - Foreman's Deck Mod Menu v1.0 [EN / RU]
 
@@ -7,7 +7,7 @@
 
 Right-docked dispatch clipboard for **Dirt Town** (Steam Build 27140130, x64): site ledger, all 23 vehicles & attachments spawner with native photos, live kN rimpull gauge, Valley beacons, weather controls, and one-click save backup. All packages are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/dirt-town/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/en/games/dirt-town/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/dirt-town-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/7d136ebe-658f-4c2a-90e1-d2e7b5235710)
 
@@ -48,7 +48,7 @@ Mirror: [GitHub Releases](https://github.com/neoru-droid/dirt-town-mod-ru/releas
 
 Планшет прораба для **Dirt Town** (Steam Build 27140130, x64): касса участка, спавнер всех 23 машин и навесного с родными фото, живой манометр тяги, карта маяков Долины, погода и бэкап сохранений. Все пакеты открыты сразу; поддержка на [Boosty](https://boosty.to/cd_tixo) добровольная.
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/dirt-town/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/dirt-town/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/dirt-town-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/7d136ebe-658f-4c2a-90e1-d2e7b5235710) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
