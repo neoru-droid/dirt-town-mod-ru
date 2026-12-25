@@ -4,7 +4,7 @@
 
 Right-docked dispatch clipboard for **Dirt Town** (Steam Build 27140130, x64): site ledger, all 23 vehicles & attachments spawner with native photos, live kN rimpull gauge, Valley beacons, weather controls, and one-click save backup. All packages are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
-[Mod Page](https://neoru-droid.github.io/en/games/dirt-town/) | [Boosty](https://boosty.to/cd_tixo) | [Telegram @neoru_droid](https://t.me/neoru_droid)
+[Mod Page](https://neoru-droid.com/en/games/dirt-town/) | [Boosty](https://boosty.to/cd_tixo) | [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Screenshots
 
